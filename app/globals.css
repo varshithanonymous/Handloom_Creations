@@ -1,0 +1,4 @@
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; background: #0f172a; color: #f1f5f9; }
+:root { --primary: #d97706; --secondary: #9ca3af; }
